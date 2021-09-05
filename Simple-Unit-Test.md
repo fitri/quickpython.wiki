@@ -30,28 +30,30 @@ There's two way of structuring unit test in python:
 ```
 
 2. Folder for unit test only
+```
 	main/
 	|_ _ _ division.py
 	|
 	|_ _ _ testing/
 		|_ _ _ test_division.py
-
+```
 
 Typically many choose the second structure since all the test are organize in separate exclusive folder so it much easier to sort the test later.
 
 
-Using python internal unit test module.
+## Using python internal unit test module.
 
 For this very simple example we going to use the same dir for the unit test and main code as the in the structure above.
 
 code inside of maincode:
 
 #take two parameter which is int and add them
+```python
 def mainfunction(x, z):
         return x + z
-
+```
 code inside of test_maincode:
-
+```python
 import maincode
 import unittest
 
@@ -64,7 +66,7 @@ class TestMaincode(unittest.TestCase):
         results = maincode.mainfunction(10,5)
         #now test the value
         self.assertEqual(results, 15)
-
+```
 
 Running the unittest code:
 
