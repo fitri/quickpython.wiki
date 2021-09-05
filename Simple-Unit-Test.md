@@ -4,7 +4,7 @@
 >
 > [Youtube Vidoes](https://www.youtube.com/watch?v=6tNS--WetLI&ab_channel=CoreySchafer)
 
-# What is unit test?
+# Unit Testing Description
 
 Unit test method to test output of a code by providing input and output and check it against the expected input. 
 
@@ -13,14 +13,14 @@ Normally unit test was separated by function, and each function should be specif
 Unit test is important so when there's refactoring, the function output can still be check and make sure the value output still correct as wanted.
 
 
-# What is test driven development(TDD)?
+# Test Driven Development
 
 TDD is the method to build software which taking prioritize writing test before actually writing the function itself.
 
 We think of the system, how the system work, how many function and what each function will do and what is the expected output. Then we wrote the function and make sure all the function passing the expected output of the unit test.
 
 
-# How to structure unit test?
+# Structuring Unit Test Folders
 
 There's two way of structuring unit test in python:
 
@@ -47,14 +47,14 @@ Typically many choose the second structure since all the test are organize in se
 
 For this very simple example we going to use the same dir for the unit test and main code as the in the structure above.
 
-code inside of maincode:
-
-#take two parameter which is int and add them
+### code inside of maincode
 ```python
+#take two parameter which is int and add them
+
 def mainfunction(x, z):
         return x + z
 ```
-code inside of test_maincode:
+### code inside of test_maincode
 ```python
 import maincode
 import unittest
@@ -70,11 +70,11 @@ class TestMaincode(unittest.TestCase):
         self.assertEqual(results, 15)
 ```
 
-Running the unittest code:
+## Running the unittest code
 
 If we are trying to run the file test_maincode.py now without any addition setup it will not return anything.
 
-Typically there two way of running the unit test:
+### Typically there two way of running the unit test
 
 	1. Using unittest module with python
 	2. Running the test module itself
