@@ -21,11 +21,11 @@ We think of the system, how the system work, how many function and what each fun
 There's two way of structuring unit test in python:
 
 1. Storing the unit test in same dir:
-"""
+```
 	main/
 	|_ _ _ division.py
 	|_ _ _ test_division.py
-"""
+```
 
 2. Folder for unit test only
 	main/
