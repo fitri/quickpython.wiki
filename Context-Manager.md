@@ -10,6 +10,14 @@ Context managers is the most efficient way of managing python resources, we can 
 
 # Normal Generator Function 
 
+In order to create context manager with decorator, we need to use the function generator. In here define a simple function generator which will take value of n and generate string based on the count value until n is reach.
+
+```python
+def function_generator(n):
+    for i in range(n+1):
+        yield (f'Line number: {i}')
+```
+
 # Creating Context Manager with Class
 
 # Context Manager with Decorator 
