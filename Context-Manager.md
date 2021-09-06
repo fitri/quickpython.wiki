@@ -14,7 +14,7 @@ In order to create context manager with decorator, we need to use the function g
 
 The reason for the empty yield is the code will replace the yield with any code we include when we call this function using 'with' keyword.
 
-Creating a function which will perform the method **__enter__** and **__exit__** using contextmanager from contextlib module:
+Creating a function which will perform the method **\__enter__** and **\__exit__** using contextmanager from contextlib module:
 
 ```python
 def function_generator(n):
