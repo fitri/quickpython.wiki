@@ -18,15 +18,22 @@ Creating a function which will perform the method __enter__ and __exit__ using c
 
 ```python
 def function_generator(n):
-    print("This is the enter action")
+    print("This is enter action")
     yield #this code will be replace with whatever code we include when call this using 'with' keyword
-    print("This is the exit action")
+    print("This is exit action")
 ```
 Now lets try call the function using 'with' keyword and inside it we pass a simple print message:
 
 ```python
 with function_generator():
     print('Hi') #this code will be print in place of 'yield'
+```
+How the output will look like?
+
+```terminal
+>>> This is enter action
+>>> Hi
+>>> this is exit action
 ```
 
 # Creating Context Manager with Class
