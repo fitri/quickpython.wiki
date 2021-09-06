@@ -30,10 +30,10 @@ with function_generator():
 ```
 How the output will look like?
 
-```bash
->>> This is enter action
->>> Hi
->>> this is exit action
+```
+This is enter action
+Hi
+This is exit action
 ```
 
 # Creating Context Manager with Class
