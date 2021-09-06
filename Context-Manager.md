@@ -10,12 +10,17 @@ Context managers is the most efficient way of managing python resources, we can 
 
 # Normal Generator Function 
 
-In order to create context manager with decorator, we need to use the function generator. In here define a simple function generator which will take value of n and generate string based on the count value until n is reach.
+In order to create context manager with decorator, we need to use the function generator. In here define a simple function generator which will yield empty value. 
+
+The reason for the empty yield is the code will replace the yield with any code we include when we call this function using 'with' keyword.
+
+Creating a function which will perform the method __enter__ and __exit__ using contextmanager from contextlib module:
 
 ```python
 def function_generator(n):
-    for i in range(n+1):
-        yield (f'Line number: {i}')
+    print("This is the enter action")
+    yield #this code will be replace with whatever code we include when call this using 'with' keyword
+    print("This is the exit action")
 ```
 
 # Creating Context Manager with Class
