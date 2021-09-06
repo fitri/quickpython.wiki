@@ -22,6 +22,12 @@ def function_generator(n):
     yield #this code will be replace with whatever code we include when call this using 'with' keyword
     print("This is the exit action")
 ```
+Now lets try call the function using 'with' keyword and inside it we pass a simple print message:
+
+```python
+with function_generator():
+    print('Hi') #this code will be print in place of 'yield'
+```
 
 # Creating Context Manager with Class
 
