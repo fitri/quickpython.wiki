@@ -10,9 +10,9 @@ __naming__
 dunder	double underscore
 maggling	wrapping or entagling
 
-[https://docs.python.org](https://docs.python.org/3/tutorial/classes.html)
-[https://knpcode.com](https://knpcode.com/python/name-mangling-in-python-with-examples)
-[https://stackoverflow.com](https://stackoverflow.com/questions/1162234/what-is-the-benefit-of-private-name-mangling-in-python)
+> [https://docs.python.org](https://docs.python.org/3/tutorial/classes.html)\
+> [https://knpcode.com](https://knpcode.com/python/name-mangling-in-python-with-examples)\
+> [https://stackoverflow.com](https://stackoverflow.com/questions/1162234/what-is-the-benefit-of-private-name-mangling-in-python)
 
 How python interpreted double underscore and single underscore.
 
