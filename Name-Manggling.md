@@ -1,17 +1,18 @@
-# How Interpreter Read Naming
-|   	|   	|
-|---	|---	|
-|_name   	|   not enforce by python interpreter	| 
-|__name |	enforce by python interpreter |
-|__name__	| python built in method or called magic method / dunder method|
-
+# Underscore in Naming
+|Naming|Interprepter Read|
+|---|---|
+|```python _name```|not enforce by python interpreter| 
+|```__name```|enforce by python interpreter|
+|```__name__```|python built in method or called magic method / dunder method|
+```python
+__naming__
+```
 dunder	double underscore
 maggling	wrapping or entagling
 
-https://docs.python.org/3/tutorial/classes.html
-https://knpcode.com/python/name-mangling-in-python-with-examples/
-https://stackoverflow.com/questions/1162234/what-is-the-benefit-of-private-name-mangling-in-python
-
+[https://docs.python.org](https://docs.python.org/3/tutorial/classes.html)
+[https://knpcode.com](https://knpcode.com/python/name-mangling-in-python-with-examples)
+[https://stackoverflow.com](https://stackoverflow.com/questions/1162234/what-is-the-benefit-of-private-name-mangling-in-python)
 
 How python interpreted double underscore and single underscore.
 
